@@ -1,8 +1,12 @@
 const { Sequelize } = require('sequelize')
 
+
+const connectionString = process.env.DATABASE_URL || ''
+
+console.log("toto" + connectionString)
 // Database
 const sequelize = new Sequelize(
-  '', // TODO: database connection string
+  connectionString, // TODO: database connection string
   {
     dialect: 'postgres',
     dialectOptions: {
